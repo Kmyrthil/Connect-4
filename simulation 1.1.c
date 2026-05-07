@@ -8,7 +8,6 @@
 #define MINWINLENGTH 4
 #define TOTAL_GAMES 10000
 
-/* FUNCTION PROTOTYPES */
 void resetBoard(char board[][COLUMNS], int count[]);
 bool checkWin(char board[][COLUMNS], int row, int col, char pm, int array[]);
 
